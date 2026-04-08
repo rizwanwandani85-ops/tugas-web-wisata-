@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karang Setra Waterland Bandung</title>
+    <style>
+        /* CSS Internal untuk Layout & Responsive */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            line-height: 1.6;
+            color: #333;
+            scroll-behavior: smooth;
+        }
+
+        header {
+            background: #0099cc; /* Warna biru air yang lebih segar */
+            color: white;
+            padding: 1.5rem 0;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 1.8rem;
+            letter-spacing: 2px;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 10px 0 0 0;
+            margin: 0;
+        }
+
+        nav ul li {
+            display: inline;
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+        }
+
+        nav ul li a:hover {
+            color: #ffeb3b;
+        }
+
+        .container {
+            width: 85%;
+            margin: auto;
+            overflow: hidden;
+            padding: 20px 0;
+        }
+
+        section {
+            padding: 40px 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        h2 {
+            color: #0077aa;
+            border-left: 5px solid #0099cc;
+            padding-left: 15px;
+        }
+
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .gallery img {
+            width: 100%;
+            max-width: 350px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 12px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.05);
+        }
+
+        .video-container {
+            margin-top: 30px;
+            text-align: center;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 25px 0;
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 0 20px rgba(0,0,0,0.05);
+        }
+
+        table th, table td {
+            border: 1px solid #eee;
+            padding: 15px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #0099cc;
+            color: white;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+
+        .btn-booking {
+            display: inline-block;
+            background: #ff5722;
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+            margin-top: 20px;
+            transition: 0.3s;
+        }
+
+        .btn-booking:hover {
+            background: #e64a19;
+            box-shadow: 0 4px 15px rgba(255,87,34,0.4);
+        }
+
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 40px 0;
+            margin-top: 40px;
+        }
+
+        /* Responsivitas */
+        @media (max-width: 768px) {
+            nav ul li {
+                display: block;
+                margin: 10px 0;
+            }
+            .container {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>KARANG SETRA WATERLAND</h1>
+        <nav>
+            <ul>
+                <li><a href="#about">Tentang</a></li>
+                <li><a href="#services">Wahana</a></li>
+                <li><a href="#gallery">Galeri</a></li>
+                <li><a href="#pricing">Harga Tiket</a></li>
+                <li><a href="#contact">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <section id="about">
+            <h2>Tentang <em>Karang Setra Bandung</em></h2>
+            <p>Kolam renang <strong>Karang Setra Waterland</strong> merupakan salah satu kolam renang bersejarah dan legendaris di Kota Bandung, Jawa Barat. Berdiri sejak <strong>3 Mei 1958</strong> dan diresmikan langsung oleh Presiden pertama RI, Ir. Soekarno.</p>
+            <p>Saat ini, Karang Setra telah bertransformasi menjadi pusat hiburan air keluarga dengan konsep modern namun tetap mempertahankan sisi historisnya. <mark>Destinasi favorit keluarga dengan harga terjangkau.</mark></p>
+        </section>
+
+        <section id="services">
+            <h2>Fasilitas & Wahana Unggulan</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px;">
+                <div>
+                    <strong>🏊 Kolam Prestasi</strong>
+                    <p>Standar olimpiade, sering digunakan untuk latihan atlet renang profesional.</p>
+                </div>
+                <div>
+                    <strong>🚲 Sepeda Udara</strong>
+                    <p>Nikmati pemandangan seluruh area kolam dari ketinggian lintasan udara.</p>
+                </div>
+                <div>
+                    <strong>🌊 Kolam Pantai & Arus</strong>
+                    <p>Rasakan sensasi ombak dan bersantai mengikuti arus air.</p>
+                </div>
+                <div>
+                    <strong>🍛 Food Court & Saung</strong>
+                    <p>Tempat istirahat yang nyaman dan pilihan kuliner yang menggugah selera.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery">
+            <h2>Galeri Visual</h2>
+            <div class="gallery">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSILQ9MbYQf2A44LVwgAT7Cu5Ivf9mhS5SKkaIX7q9yxA&s=10" alt="Kolam Renang">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTON4yHt9vxYgP1dGh3NSaVpi8pOYkEK8Ca3OGUyzCxIA&s=10" alt="Waterpark">
+            </div>
+
+            <div class="video-container">
+                <h3>Cuplikan Wahana</h3>
+                <video width="100%" controls>
+                    <iframe src="video.mp4" type="video/mp4">
+                    Browser Anda tidak mendukung tag video.
+                </video>
+            </div>
+        </section>
+
+        <section id="pricing">
+            <h2>Harga Tiket Masuk</h2>
+            <p>Nikmati seluruh fasilitas wahana air dengan paket harga berikut:</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Hari</th>
+                        <th>Kategori</th>
+                        <th>Harga Tiket</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Senin - Jumat</strong> (Weekday)</td>
+                        <td>Umum / Dewasa / Anak</td>
+                        <td>Rp 45.000</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Sabtu - Minggu</strong> (Weekend)</td>
+                        <td>Umum / Dewasa / Anak</td>
+                        <td>Rp 50.000</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Libur Nasional</strong> (High Season)</td>
+                        <td>Semua Kategori</td>
+                        <td>Rp 50.000 - Rp 60.000</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="3"><em>*Harga dapat berubah sewaktu-waktu tanpa pemberitahuan sebelumnya.</em></td>
+                    </tr>
+                </tfoot>
+            </table>
+            <div style="text-align: center;">
+                <a href="formpendaftaran.html" class="btn-booking">Isi Formulir Kunjungan Grup</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer id="contact">
+        <p><strong>KARANG SETRA WATERLAND BANDUNG</strong></p>
+        <p>Jl. Sirnagalih No.15, Gegerkalong, Kec. Sukasari, Kota Bandung.</p>
+        <p>Hubungi kami: <a href="mailto:info@karangsetra.com" style="color: #ffeb3b;">info@karangsetra.com</a> | Telp: +62 811-2072-503</p>
+        <div style="margin-top: 20px; font-size: 0.8rem; opacity: 0.7;">
+            &copy; 2026 Visit Bandung Project. All Rights Reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
